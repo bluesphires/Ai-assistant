@@ -15,7 +15,7 @@ NODE_ENV=development
 MONGODB_URI=mongodb://localhost:27017/leena-ai
 
 # JWT Secret
-JWT_SECRET=leena-ai-super-secret-jwt-key-2024-change-in-production
+JWT_SECRET=your-super-secret-jwt-key-change-in-production
 
 
 # Email Configuration (Optional - can be configured later)
