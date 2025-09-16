@@ -17,6 +17,9 @@ MONGODB_URI=mongodb://localhost:27017/leena-ai
 # JWT Secret
 JWT_SECRET=your-super-secret-jwt-key-change-in-production
 
+# OpenAI Configuration
+OPENAI_API_KEY=your-openai-api-key-here
+OPENAI_MODEL=gpt-3.5-turbos isus
 
 # Email Configuration (Optional - can be configured later)
 EMAIL_HOST=smtp.gmail.com
@@ -97,7 +100,7 @@ sudo systemctl start mongodb
 1. **Backend Health Check**: http://localhost:5000/api/health
 2. **Frontend**: http://localhost:3000
 3. **Database**: MongoDB should be running
-
+4. **OpenAI**: API key is configured
 
 ## 🔧 Troubleshooting
 
