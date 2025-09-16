@@ -15,10 +15,10 @@ NODE_ENV=development
 MONGODB_URI=mongodb://localhost:27017/leena-ai
 
 # JWT Secret
-JWT_SECRET=leena-ai-super-secret-jwt-key-2024-change-in-production
+JWT_SECRET=your-super-secret-jwt-key-change-in-production
 
 # OpenAI Configuration
-OPENAI_API_KEY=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
+OPENAI_API_KEY=your-openai-api-key-here
 OPENAI_MODEL=gpt-3.5-turbos isus
 
 # Email Configuration (Optional - can be configured later)
